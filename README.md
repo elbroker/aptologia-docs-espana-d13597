@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1846 estudios)
+# Estudios de vivienda: España — Aptología (1847 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1403,6 +1403,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Almería (España) vs Barcelos (Portugal): Barcelos (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-d13597.readthedocs.io/es/latest/comparar-venta-almeria-es-vs-barcelos-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almeria-es-vs-barcelos-pt>
 - [Venta en Almería (España) vs Castelo Branco (Portugal): Almería (España) es 2,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-d13597.readthedocs.io/es/latest/comparar-venta-almeria-es-vs-castelo-branco-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almeria-es-vs-castelo-branco-pt>
 - [Venta en Almería (España) vs Dallas (Estados Unidos): Dallas (Estados Unidos) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-d13597.readthedocs.io/es/latest/comparar-venta-almeria-es-vs-dallas-us) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almeria-es-vs-dallas-us>
+- [Venta en Almería (España) vs La Roche-sur-Yon (Francia): Almería (España) es 1,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-d13597.readthedocs.io/es/latest/comparar-venta-almeria-es-vs-la-roche-sur-yon-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almeria-es-vs-la-roche-sur-yon-fr>
 - [Venta en Almería (España) vs Le Havre (Francia): Almería (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-d13597.readthedocs.io/es/latest/comparar-venta-almeria-es-vs-le-havre-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almeria-es-vs-le-havre-fr>
 - [Venta en Almería (España) vs Mafra (Portugal): Mafra (Portugal) es 3,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-d13597.readthedocs.io/es/latest/comparar-venta-almeria-es-vs-mafra-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almeria-es-vs-mafra-pt>
 - [Venta en Almería (España) vs Saanich (Canadá): Saanich (Canadá) es 3,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-d13597.readthedocs.io/es/latest/comparar-venta-almeria-es-vs-saanich-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almeria-es-vs-saanich-ca>
